@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pillow
+transformers
+torch
+python-multipart
+numpy
