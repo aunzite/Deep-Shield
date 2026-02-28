@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  @apply h-full;
+}
+
+body {
+  @apply bg-ds-bg text-slate-100 antialiased;
+  background-image: theme("backgroundImage.ds-gradient");
+  background-attachment: fixed;
+}
+
+* {
+  @apply border-slate-700;
+}
+
+.ds-card {
+  @apply bg-ds-card/90 border border-slate-800 rounded-2xl shadow-xl shadow-indigo-900/30 backdrop-blur;
+}
+
+.ds-btn-primary {
+  @apply inline-flex items-center justify-center rounded-lg bg-gradient-to-r from-ds-accent to-ds-accent-soft px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-indigo-900/40 transition-transform transition-shadow hover:-translate-y-0.5 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ds-accent focus-visible:ring-offset-2 focus-visible:ring-offset-ds-bg;
+}
+
+.ds-tab {
+  @apply flex-1 cursor-pointer rounded-xl px-4 py-2 text-sm font-medium transition-colors;
+}
+
+.ds-tab-active {
+  @apply bg-slate-900 text-white shadow-inner shadow-indigo-900/40;
+}
+
+.ds-tab-inactive {
+  @apply text-slate-400 hover:text-slate-100;
+}
+
+.ds-badge {
+  @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold;
+}
+
+.ds-badge-low {
+  @apply bg-emerald-500/20 text-emerald-300 border border-emerald-500/40;
+}
+
+.ds-badge-medium {
+  @apply bg-amber-500/20 text-amber-300 border border-amber-500/40;
+}
+
+.ds-badge-high {
+  @apply bg-rose-500/20 text-rose-300 border border-rose-500/40;
+}
+
